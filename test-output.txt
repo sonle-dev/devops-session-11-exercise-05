@@ -1,0 +1,11 @@
+== 1. nginx -t
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+== 2. File tĩnh qua HTTPS, không qua Gateway
+<h1>Frontend tinh do Nginx phuc vu</h1>
+== 3. /api/ -> Gateway
+GATEWAY path=/api/orders
+== 4. Rate limit: 100 request dồn dập từ một IP
+     46 200
+     54 429
+== PASS
